@@ -1,0 +1,295 @@
+{
+  "version": 1,
+  "generated_at": "2026-11-30T16:44:00+09:00",
+  "generated_label": "11월 30일 (월) 오후 4:44 기준",
+  "owner": {
+    "name": "수진"
+  },
+  "location_label": "잠실",
+  "greeting": "오늘은 저녁 약속과 아이 수업이 있어요. 내일은 오후 5시 전후로 아이 일정과 운동이 겹쳐 있으니 동선만 한 번 봐 두면 좋겠어요.",
+  "source_note": "일정은 안드로이드 캘린더, 날씨는 Apple Weather·AirKorea 기준",
+  "weather": {
+    "place": "서울 송파구 잠실",
+    "observed_at": "2026-11-30T16:44:00+09:00",
+    "now": {
+      "temp": 14,
+      "feels": 11,
+      "condition": "구름 조금",
+      "icon": "partly",
+      "high": 15,
+      "low": 4,
+      "humidity": 71,
+      "wind": "남서풍 13km/h",
+      "uv": 0
+    },
+    "sun": {
+      "rise": "07:26",
+      "set": "17:14"
+    },
+    "air": {
+      "station": "송파구",
+      "observed_at": "16:00",
+      "pm10": {
+        "value": 38,
+        "grade": "보통"
+      },
+      "pm25": {
+        "value": 14,
+        "grade": "좋음"
+      },
+      "grade_24h": "좋음"
+    },
+    "hourly": [
+      {
+        "time": "17:00",
+        "temp": 14,
+        "icon": "partly",
+        "rain": 0
+      },
+      {
+        "time": "18:00",
+        "temp": 13,
+        "icon": "partly",
+        "rain": 0
+      },
+      {
+        "time": "19:00",
+        "temp": 13,
+        "icon": "partly",
+        "rain": 0
+      },
+      {
+        "time": "20:00",
+        "temp": 12,
+        "icon": "cloud",
+        "rain": 0
+      },
+      {
+        "time": "21:00",
+        "temp": 12,
+        "icon": "cloud",
+        "rain": 0
+      },
+      {
+        "time": "22:00",
+        "temp": 12,
+        "icon": "cloud",
+        "rain": 0
+      }
+    ],
+    "daily": [
+      {
+        "date": "2026-11-30",
+        "label": "오늘",
+        "condition": "구름 조금",
+        "icon": "partly",
+        "high": 15,
+        "low": 4,
+        "rain": 0
+      },
+      {
+        "date": "2026-12-01",
+        "label": "화",
+        "condition": "구름 조금",
+        "icon": "partly",
+        "high": 12,
+        "low": 3,
+        "rain": 0
+      },
+      {
+        "date": "2026-12-02",
+        "label": "수",
+        "condition": "흐림",
+        "icon": "cloud",
+        "high": 12,
+        "low": 1,
+        "rain": 21
+      },
+      {
+        "date": "2026-12-03",
+        "label": "목",
+        "condition": "비",
+        "icon": "rain",
+        "high": 13,
+        "low": 4,
+        "rain": 73
+      },
+      {
+        "date": "2026-12-04",
+        "label": "금",
+        "condition": "대체로 맑음",
+        "icon": "sun",
+        "high": 11,
+        "low": 1,
+        "rain": 0
+      },
+      {
+        "date": "2026-12-05",
+        "label": "토",
+        "condition": "강한 비",
+        "icon": "rain",
+        "high": 12,
+        "low": 3,
+        "rain": 76
+      }
+    ],
+    "attribution": "Apple Weather",
+    "attribution_url": "https://developer.apple.com/weatherkit/data-source-attribution/",
+    "air_attribution": "AirKorea · 한국환경공단",
+    "air_attribution_url": "https://www.airkorea.or.kr/"
+  },
+  "schedule_note": "안드로이드 캘린더 일정이에요 (공개 웹용으로 민감한 상세명은 요약 표기).",
+  "schedule": [
+    {
+      "id": "20261130-1800",
+      "date": "2026-11-30",
+      "start": "18:00",
+      "end": null,
+      "title": "저녁 약속",
+      "category": "care",
+      "note": null
+    },
+    {
+      "id": "20261130-2000",
+      "date": "2026-11-30",
+      "start": "20:00",
+      "end": null,
+      "title": "아이 수업",
+      "category": "care",
+      "note": null
+    },
+    {
+      "id": "20261201-1640",
+      "date": "2026-12-01",
+      "start": "16:40",
+      "end": "17:40",
+      "title": "아이 한문",
+      "category": "lesson",
+      "note": null
+    },
+    {
+      "id": "20261201-1700-t",
+      "date": "2026-12-01",
+      "start": "17:00",
+      "end": "18:30",
+      "title": "아이 과외",
+      "category": "lesson",
+      "note": "아이 과외"
+    },
+    {
+      "id": "20261201-1700-pt",
+      "date": "2026-12-01",
+      "start": "17:00",
+      "end": "18:00",
+      "title": "PT 운동",
+      "category": "fitness",
+      "note": "5시부터 1시간"
+    },
+    {
+      "id": "20261202-0800",
+      "date": "2026-12-02",
+      "start": "08:00",
+      "end": null,
+      "title": "개인 일정",
+      "category": "care",
+      "note": null
+    },
+    {
+      "id": "20261202-1700",
+      "date": "2026-12-02",
+      "start": "17:00",
+      "end": "17:50",
+      "title": "아이 축구",
+      "category": "fitness",
+      "note": null
+    },
+    {
+      "id": "20261203-1400",
+      "date": "2026-12-03",
+      "start": "14:00",
+      "end": null,
+      "title": "공기청정기 검사",
+      "category": "admin",
+      "note": null
+    },
+    {
+      "id": "20261204-1800",
+      "date": "2026-12-04",
+      "start": "18:00",
+      "end": null,
+      "title": "카페 회식",
+      "category": "social",
+      "note": null
+    },
+    {
+      "id": "20261205-0900",
+      "date": "2026-12-05",
+      "start": "09:00",
+      "end": null,
+      "title": "아이 수업",
+      "category": "lesson",
+      "note": null
+    },
+    {
+      "id": "20261207-1220",
+      "date": "2026-12-07",
+      "start": "12:20",
+      "end": null,
+      "title": "병원 일정",
+      "category": "care",
+      "note": null
+    }
+  ],
+  "places": {
+    "half_coffee": {
+      "name": "하프커피",
+      "kind": "카페 · 군자동",
+      "address": "서울 광진구 군자동 · 하프커피 익스프레스 군자역점",
+      "payment": "사업자 카드",
+      "pay_note": "카페에서 쓰는 물건은 이 카드로",
+      "emoji": "☕"
+    },
+    "home": {
+      "name": "우리집",
+      "kind": "우리집 · 잠실동",
+      "address": "서울 송파구 잠실동 (상세 주소 비공개)",
+      "payment": "간편결제 / 개인 계좌",
+      "pay_note": "집에서 쓰는 물건은 간편결제로",
+      "emoji": "🏠"
+    },
+    "accounts": [
+      {
+        "name": "쿠팡",
+        "host": "coupang.com",
+        "status": "connected"
+      }
+    ]
+  },
+  "parcels": {
+    "active": 0,
+    "items": [],
+    "note": "쿠팡 주문이나 송장이 등록되면 아침 브리핑에서 자동으로 채워집니다."
+  },
+  "jobs": {
+    "airline": {
+      "label": "대한항공 로그인 연결 대기",
+      "detail": "koreanair.com",
+      "status": "pending",
+      "url": "https://www.koreanair.com/"
+    },
+    "postings": [],
+    "note": "채용·관심 공고는 등록되면 이 카드에 모아 둡니다."
+  },
+  "interests": [
+    {
+      "id": "i1",
+      "text": "하프커피 · 우리집 주문은 배송지를 나눠서 챙기기",
+      "tag": "카페"
+    },
+    {
+      "id": "i2",
+      "text": "대한항공 연결되면 예약·마일리지도 함께 보기",
+      "tag": "여행"
+    }
+  ]
+}

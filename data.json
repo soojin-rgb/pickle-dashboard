@@ -6,7 +6,7 @@
     "name": "수진"
   },
   "location_label": "잠실",
-  "greeting": "오늘은 낮까지 흐리다 밤늦게 비가 내려요(미세먼지 좋음). 오전 9시 수영 예약, 10시 노무사 미팅, 오후 5시 아이 축구가 이어집니다.",
+  "greeting": "오늘은 낮까지 흐리다 밤늦게 비가 내려요(미세먼지 좋음). 개인 일정은 비공개 설정 전까지 가려 두었어요.",
   "source_note": "일정은 안드로이드 캘린더(어젯밤 확인분), 날씨는 Apple Weather·AirKorea 기준",
   "weather": {
     "place": "서울 송파구 잠실",
@@ -155,90 +155,8 @@
     "air_attribution": "AirKorea · 한국환경공단",
     "air_attribution_url": "https://www.airkorea.or.kr/"
   },
-  "schedule_note": "안드로이드 캘린더 일정이에요 (어젯밤 확인분 기준, 공개 웹용으로 민감한 상세명은 요약 표기).",
-  "schedule": [
-    {
-      "id": "20261202-0800",
-      "date": "2026-12-02",
-      "start": "08:00",
-      "end": "09:00",
-      "title": "개인 일정",
-      "category": "care",
-      "note": null
-    },
-    {
-      "id": "20261202-0900",
-      "date": "2026-12-02",
-      "start": "09:00",
-      "end": "10:00",
-      "title": "수영 예약",
-      "category": "fitness",
-      "note": "9시 예약 알림 설정"
-    },
-    {
-      "id": "20261202-1000",
-      "date": "2026-12-02",
-      "start": "10:00",
-      "end": "11:00",
-      "title": "노무사 미팅",
-      "category": "admin",
-      "note": null
-    },
-    {
-      "id": "20261202-1700",
-      "date": "2026-12-02",
-      "start": "17:00",
-      "end": "17:50",
-      "title": "아이 축구",
-      "category": "fitness",
-      "note": null
-    },
-    {
-      "id": "20261203-1400",
-      "date": "2026-12-03",
-      "start": "14:00",
-      "end": null,
-      "title": "공기청정기 검사",
-      "category": "admin",
-      "note": null
-    },
-    {
-      "id": "20261204-1800",
-      "date": "2026-12-04",
-      "start": "18:00",
-      "end": null,
-      "title": "카페 회식",
-      "category": "social",
-      "note": null
-    },
-    {
-      "id": "20261205-0900",
-      "date": "2026-12-05",
-      "start": "09:00",
-      "end": null,
-      "title": "아이 수업",
-      "category": "lesson",
-      "note": null
-    },
-    {
-      "id": "20261207-1220",
-      "date": "2026-12-07",
-      "start": "12:20",
-      "end": null,
-      "title": "병원 일정",
-      "category": "care",
-      "note": null
-    },
-    {
-      "id": "20261216-1205",
-      "date": "2026-12-16",
-      "start": "12:05",
-      "end": "13:05",
-      "title": "〈듄: 파트 3〉",
-      "category": "social",
-      "note": "코엑스"
-    }
-  ],
+  "schedule_note": "개인 일정 상세는 저장소 비공개 전환 전까지 가려 두었습니다.",
+  "schedule": [],
   "places": {
     "half_coffee": {
       "name": "하프커피",
@@ -282,23 +200,8 @@
   "interests": [
     {
       "id": "i1",
-      "text": "하프커피 · 우리집 주문은 배송지를 나눠서 챙기기",
-      "tag": "카페"
-    },
-    {
-      "id": "i2",
-      "text": "12/4(금) 18:00 카페 회식 — 군자역 근처 장소와 인원 정리하기",
-      "tag": "카페"
-    },
-    {
-      "id": "i3",
-      "text": "〈듄: 파트 3〉 12/16(수) 12:05 코엑스 부티크 스위트 예매 완료",
-      "tag": "영화"
-    },
-    {
-      "id": "i4",
-      "text": "대한항공 연결되면 예약·마일리지도 함께 보기",
-      "tag": "여행"
+      "text": "매장 · 집 주문 구분 관리",
+      "tag": "생활"
     }
   ]
 }
